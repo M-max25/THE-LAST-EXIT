@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Barlow Condensed", sans-serif;
+  --font-sans: "DM Sans", sans-serif;
+  --font-mono: "IBM Plex Mono", monospace;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #060709;
+    color: #d8d4c8;
+    font-family: var(--font-sans);
+  }
+}
+
+/* Subtle PS1 / VHS CRT scanlines (zero backdrop-filter so WebGL never stalls) */
+.crt-scanlines {
+  background-image: repeating-linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0) 0px,
+    rgba(0, 0, 0, 0) 2px,
+    rgba(0, 0, 0, 0.22) 3px,
+    rgba(0, 0, 0, 0.22) 4px
+  );
+}
+
+.crt-vignette {
+  background: radial-gradient(
+    ellipse at center,
+    rgba(0, 0, 0, 0) 48%,
+    rgba(3, 4, 6, 0.62) 86%,
+    rgba(2, 2, 4, 0.92) 100%
+  );
+}
+
+@keyframes horror-flicker {
+  0%, 100% { opacity: 1; }
+  48% { opacity: 0.98; }
+  50% { opacity: 0.72; }
+  52% { opacity: 0.99; }
+  81% { opacity: 0.94; }
+  82% { opacity: 0.65; }
+  84% { opacity: 1; }
+}
+
+.animate-horror-flicker {
+  animation: horror-flicker 5.5s infinite;
+}

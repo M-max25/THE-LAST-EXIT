@@ -1,0 +1,6 @@
+{
+  "name": "The Last Exit",
+  "description": "A first-person retro PS1/PS2 survival horror game set inside the abandoned Blackwood Institute. Evade The Caretaker, uncover hidden recordings, operate live security cameras, and find five escape components across multiple endings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
